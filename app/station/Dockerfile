@@ -42,7 +42,7 @@ RUN --mount=type=cache,target=/root/.cache/go-build \
     -ldflags="-s -w -X github.com/3to1go/shared/buildinfo.Version=$VERSION -X github.com/3to1go/shared/buildinfo.Commit=$REVISION" \
     ./cmd/server
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG VERSION=
 ARG REVISION=
 LABEL org.opencontainers.image.version=$VERSION org.opencontainers.image.revision=$REVISION
