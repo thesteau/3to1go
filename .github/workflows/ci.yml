@@ -168,7 +168,7 @@ jobs:
           npm --prefix app ci
           npm --prefix app run build
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           working-directory: app/${{ matrix.module }}
